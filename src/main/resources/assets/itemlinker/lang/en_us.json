@@ -1,0 +1,13 @@
+{
+  "itemGroup.itemlinker": "Example Mod Tab",
+  "block.itemlinker.example_block": "Example Block",
+  "item.itemlinker.example_item": "Example Item",
+
+  "itemlinker.configuration.title": "Item Linker Configs",
+  "itemlinker.configuration.section.itemlinker.common.toml": "Item Linker Configs",
+  "itemlinker.configuration.section.itemlinker.common.toml.title": "Item Linker Configs",
+  "itemlinker.configuration.items": "Item List",
+  "itemlinker.configuration.logDirtBlock": "Log Dirt Block",
+  "itemlinker.configuration.magicNumberIntroduction": "Magic Number Text",
+  "itemlinker.configuration.magicNumber": "Magic Number"
+}
