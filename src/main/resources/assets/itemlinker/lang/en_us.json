@@ -9,5 +9,8 @@
   "itemlinker.configuration.items": "Item List",
   "itemlinker.configuration.logDirtBlock": "Log Dirt Block",
   "itemlinker.configuration.magicNumberIntroduction": "Magic Number Text",
-  "itemlinker.configuration.magicNumber": "Magic Number"
+  "itemlinker.configuration.magicNumber": "Magic Number",
+
+  "key.categories.itemlinker": "Item Linker",
+  "key.itemlinker.linkitem": "Link Item"
 }
